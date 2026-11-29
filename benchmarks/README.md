@@ -282,3 +282,10 @@ Other projects, such as [DuckDuckGo MCP](https://github.com/nickclyde/duckduckgo
 and [SearXNG MCP](https://github.com/ihor-sokoliuk/mcp-searxng), were reviewed
 for their documented interfaces, not benchmarked. No claim about their
 relative performance or quality is made.
+
+## 24-hour periodic stability test (2026-11-28)
+
+The historical build completed 1,440 samples and 11,544 successful MCP calls
+(11,520 synthetic and 24 live), with zero failures and no OOM. See the
+[full report and archived evidence](stability.md). It predates RRF and
+concurrent cache-miss coordination.

@@ -1,0 +1,76 @@
+{
+  "state": "exited",
+  "exit_code": 0,
+  "oom": false,
+  "complete": true,
+  "samples": 1440,
+  "cold": {
+    "n": 5760,
+    "ok": 5760,
+    "hits": 0,
+    "p50": 51.23,
+    "p95": 55.86,
+    "p99": 57.34
+  },
+  "warm": {
+    "n": 5760,
+    "ok": 5760,
+    "hits": 5760,
+    "p50": 17.5,
+    "p95": 27.11,
+    "p99": 28.45
+  },
+  "live": {
+    "n": 24,
+    "ok": 24,
+    "hits": 0,
+    "p50": 1055.77,
+    "p95": 1088.25,
+    "p99": 1095.43
+  },
+  "memory_peak_mib": 128.6,
+  "cache_peak_bytes": 232595,
+  "cache_peak_files": 85,
+  "source_commit": "d37c23bbaca99943aff11e3513177e0d868290ca",
+  "source_version": "0.17.2.dev100+gd37c23bba",
+  "source_revision_evidence": "historical build record; tested image has no OCI revision label",
+  "duration_seconds": 86400.03,
+  "configuration": {
+    "synthetic_provider_delay_ms": 20,
+    "synthetic_concurrency": 4,
+    "interval_seconds": 60,
+    "live_interval_seconds": 3600,
+    "live_provider": "keenable",
+    "cpu_limit": 1,
+    "memory_limit_mib": 512,
+    "search_cache_ttl_seconds": 900,
+    "cache_prune_interval_seconds": 300,
+    "cache_max_size_mib": 32
+  },
+  "first": {
+    "at": "2026-11-27T18:36:18.292675+00:00",
+    "event": "start",
+    "cpu_usec": 3197111,
+    "memory_bytes": 108822528,
+    "memory_peak_bytes": 108822528,
+    "cache_files": 0,
+    "cache_bytes": 0,
+    "duration_seconds": 86400,
+    "interval_seconds": 60,
+    "live_interval_seconds": 3600
+  },
+  "last": {
+    "at": "2026-11-28T18:36:16.637505+00:00",
+    "event": "end",
+    "cpu_usec": 1003042797,
+    "memory_bytes": 121012224,
+    "memory_peak_bytes": 134848512,
+    "cache_files": 76,
+    "cache_bytes": 200537,
+    "elapsed_seconds": 86400.03
+  },
+  "cpu_seconds": 999.845686,
+  "cpu_mean_one_core_percent": 1.157228,
+  "memory_final_mib": 115.41,
+  "events_sha256": "81287c2ab48ddecb41c9179b260ccff26f127223756719823e4143d95be37f4f"
+}
